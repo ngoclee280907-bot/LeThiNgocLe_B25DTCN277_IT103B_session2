@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script> 
+        let bookName = prompt("Nhập tên sách:");
+        let authorName = prompt("Nhập tên tác giả:");
+        let publishYear = Number(prompt("Nhập năm xuất bản:"));
+
+        let currentYear = new Date().getFullYear();
+
+        let message = "";
+
+        if (publishYear === currentYear) {
+        message = "Đây là sách mới!";
+        } else if (currentYear - publishYear <= 5) {
+        message = "Sách khá mới";
+        } else {
+        message = "Sách đã cũ";
+        }
+
+        console.log(`
+        --- THÔNG TIN SÁCH ---
+
+        Tên sách: ${bookName}
+        Tác giả: ${authorName}
+        Năm xuất bản: ${publishYear}
+
+        Đánh giá: ${message}
+        ----------------------
+        `);
+    </script>
+</body>
+</html>
